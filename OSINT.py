@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """
 BLACKGLASS-APEX - Advanced Persistent OSINT & Dossier Generation Framework
-【黑玻璃】- Complete Digital Footprint Reconstruction • 5000+ Lines of Pure Power
-Version: 11.0-APEX - Generates Doxbin-Style Dossiers with Real Data Extraction
+Version: 11.0-APEX - Generates Dossiers with Data Extraction
 """
 
 import os
@@ -1553,8 +1552,8 @@ class BlackGlassApex:
         while True:
             os.system('clear')
             print(f"{R}{BANNER}{RESET}")
-            print(f"\n{BOLD}{R}                     BLACKGLASS-APEX v{self.version}{RESET}")
-            print(f"{BOLD}{C}                     Complete Doxbin-Style Dossier Generator{RESET}\n")
+            print(f"\n{BOLD}{R}                     BLACKGLASS v{self.version}{RESET}")
+            print(f"{BOLD}{C}                       By - Phoneix/Minthol{RESET}\n")
             
             print(f"{BOLD}{Y}╔══════════════════════════════════════════════════════════╗{RESET}")
             print(f"{BOLD}{Y}║                    MAIN MENU                              ║{RESET}")
@@ -1742,7 +1741,7 @@ class BlackGlassApex:
 def main():
     """Main function"""
     try:
-        print(f"{G}[*] Initializing BLACKGLASS-APEX v11.0...{RESET}")
+        print(f"{G}[*] Initializing BLACKGLASS...{RESET}")
         print(f"{C}[*] Loading modules...{RESET}")
         time.sleep(1)
         
